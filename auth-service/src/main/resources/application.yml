@@ -1,0 +1,10 @@
+server:
+  port: ${AUTH_PORT:8081}
+spring:
+  data:
+    mongodb:
+      uri: ${AUTH_MONGO_URI:mongodb://localhost:27017/auth}
+app:
+  jwt-secret: ${JWT_SECRET}
+  viewer-password: ${VIEWER_PASSWORD:}
+  admin-password: ${ADMIN_PASSWORD:}
